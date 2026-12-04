@@ -223,7 +223,11 @@ return {
 		priority = 1000,
 		opts = {
 			style = "moon",
-			transparent = false,
+			transparent = true,
+			styles = {
+				sidebars = "transparent",
+				floats = "transparent",
+			},
 			on_highlights = function(hl, c)
 				hl.WinSeparator = { fg = c.blue, bold = true }
 			end,
